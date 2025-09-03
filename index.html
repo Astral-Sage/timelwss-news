@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeless News Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📰 Timeless News Explorer</h1>
+    <p class="subtitle">Discover headlines from any time period with style ✨</p>
+
+    <!-- Search Form -->
+    <div class="form-section">
+        <label>Newspaper:</label>
+        <select id="source">
+            <option value="nyt">The New York Times</option>
+        </select>
+
+        <label>Keyword:</label>
+        <input type="text" id="keyword" placeholder="Type a topic...">
+
+        <label>Start Date:</label>
+        <input type="date" id="startDate">
+
+        <label>End Date:</label>
+        <input type="date" id="endDate">
+
+        <button id="searchBtn">🔍 Search News</button>
+    </div>
+
+    <div id="loading" class="hidden">⏳ Loading news...</div>
+
+    <!-- Results -->
+    <div id="results"></div>
+<button id="loadMoreBtn" class="hidden">⬇️ Load More</button>
+
+</div>
+
+<label>Search In:</label>
+<select id="searchIn">
+    <option value="all">All Fields</option>
+    <option value="headline">Headline Only</option>
+    <option value="snippet">Snippet Only</option>
+</select>
+
+<script src="script.js"></script>
+</body>
+</html>

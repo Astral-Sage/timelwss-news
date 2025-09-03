@@ -1,0 +1,170 @@
+/* 🌈 Animated Full Background */
+body {
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #ffe3d2, #fcb69f, #ffdde1, #ee9ca7, #ff9a9e);
+    background-size: 400% 400%;
+    animation: bgAnimation 15s ease infinite;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Glassmorphism Container */
+.container {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    border-radius: 15px;
+    padding: 25px;
+    width: 90%;
+    max-width: 600px;
+    text-align: center;
+    box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Title and Subtitle */
+h1 {
+    font-size: 2.4rem;
+    margin-bottom: 5px;
+    color: white;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: #f7f7f7;
+    margin-bottom: 20px;
+}
+
+/* Form Layout */
+.form-section {
+    display: grid;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+label {
+    font-weight: bold;
+    color: white;
+}
+
+input, select {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    background: white;
+    box-shadow: 0px 0px 8px rgba(255,255,255,0.8);
+}
+
+/* Search Button */
+button {
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+button:hover {
+    background: linear-gradient(45deg, #ee0979, #ff6a00);
+    transform: translateY(-2px) scale(1.05);
+}
+
+/* Results */
+#results {
+    margin-top: 20px;
+}
+
+/* Article Card */
+.article {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+
+.article:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: scale(0.98); }
+    to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes bgAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+#loadMoreBtn {
+    margin: 20px auto;
+    display: block;
+    background: linear-gradient(45deg, #4facfe, #00f2fe);
+    color: white;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    transition: 0.3s ease-in-out;
+}
+
+#loadMoreBtn:hover {
+    background: linear-gradient(45deg, #00f2fe, #4facfe);
+    transform: translateY(-2px) scale(1.05);
+}
+.article {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    transition: 0.3s ease-in-out;
+}
+
+.article:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.2);
+}
+
+.article img.thumb {
+    width: 120px;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.article-content {
+    flex: 1;
+    text-align: left;
+}
+select#searchIn {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    font-size: 1rem;
+    outline: none;
+    background: rgba(255, 255, 255, 0.8);
+    transition: 0.3s;
+}
